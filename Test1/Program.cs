@@ -9,6 +9,8 @@
         {
             Console.WriteLine("Guess a number between 1 and 10:");
             string? input = Console.ReadLine();
+
+
             if (!int.TryParse(input, out int guess))
             {
                 Console.WriteLine("Invalid input. Please enter a number.");
