@@ -6,8 +6,7 @@
     }
     static void start()
     {
-        Console.WriteLine("Calculator active");
-        Console.WriteLine("do you want to open the calculator? (y/n)");
+        Console.WriteLine("Calculator active do you wish to use it? (y/n) ");
         string? input = Console.ReadLine();
         if (input == "y")
         {
