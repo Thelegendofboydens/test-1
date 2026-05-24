@@ -28,20 +28,8 @@
         {
             Console.WriteLine("calculator clodsed");
         }
-        else
-        {
-            Console.WriteLine("wrong paramator try again");
-            Console.WriteLine("do you wish to continue using the calculator y/n");
-        string? ask1 = Console.ReadLine();
-        if (ask1 == "y")
-        {
-            Calculate();
-        }
-        else if (ask1 == "n")
-        {
-            Console.WriteLine("calculator clodsed");
-        }
-        }
+      
+        
     }
     static void Calculate()
     {
